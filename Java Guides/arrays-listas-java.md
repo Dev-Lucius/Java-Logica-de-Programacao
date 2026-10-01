@@ -1,8 +1,9 @@
 # 📘 SUPER RESUMO: ARRAYS E LISTAS EM JAVA
 
 > **Versão-base:** Java SE 25 — a LTS mais recente (as LTS atuais são 8, 11, 17, 21 e 25). Quando um recurso depende da versão, aparece como **(Java N+)**.
+> 
 > **Fontes:** Java Language Specification (JLS, cap. 4, 5, 10 e 15) e Java SE 25 API Documentation (`java.util`, `java.lang`). Os links estão na seção **Referências oficiais**, no final.
-> **Legenda:** **⚠️ Atenção** = regra importante · **✅ Boa prática** · **💡 Pegadinha** = o que costuma confundir.
+> 
 > **Imports:** nos exemplos, assuma `import java.util.*;` quando necessário.
 
 ### Recursos que dependem da versão do Java
