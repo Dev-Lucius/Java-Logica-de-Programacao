@@ -1,15 +1,13 @@
-# Create README.md file with the content previously provided
+#  Lógica de Programação em Java — Exercícios Resolvidos
 
-# 🧩 Lógica de Programação em Java — Exercícios Resolvidos
-
-**Hello World!** 👋  
+**Hello World!** 
 Este projeto reúne uma coleção de exercícios resolvidos utilizando a linguagem **Java**, com foco no desenvolvimento da **lógica de programação** e no domínio dos **fundamentos da linguagem**.
 
 A proposta deste repositório é servir como um **guia de estudos**, tanto para quem está começando quanto para quem deseja revisar conceitos essenciais de programação.
 
 ---
 
-## 🎯 Objetivos do Repositório
+## Objetivos do Repositório
 
 - Consolidar os principais conceitos de lógica de programação
 - Praticar a sintaxe e estruturas básicas do Java
@@ -19,7 +17,7 @@ A proposta deste repositório é servir como um **guia de estudos**, tanto para 
 
 ---
 
-## 📂 Organização do Conteúdo
+## Organização do Conteúdo
 
 Os exercícios estão divididos por tópicos fundamentais da programação:
 
@@ -47,12 +45,12 @@ Os exercícios estão divididos por tópicos fundamentais da programação:
 
 ---
 
-## 📚 Resumo da Linguagem
+## Resumo da Linguagem
 
 Você pode conferir Resumos completos da Linguagem Java que estão disponíveis em meu Notion
 - [Notion]()
 
-## ▶️ Como Executar os Exercícios
+## Como Executar os Exercícios
 
 1. Clone este repositório:
    ```bash
@@ -60,7 +58,7 @@ Você pode conferir Resumos completos da Linguagem Java que estão disponíveis 
 
 ---
 
-## 📜 Licença
+## Licença
 
 Este projeto está licenciado sob os termos da MIT License.
 Você pode usar e adaptar o conteúdo livremente.
