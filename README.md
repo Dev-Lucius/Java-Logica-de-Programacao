@@ -54,7 +54,7 @@ Você pode conferir Resumos completos da Linguagem Java que estão disponíveis 
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-REPOSITORIO.git
+   git clone https://github.com/Dev-Lucius/Java-Logica-de-Programacao
 
 ---
 
